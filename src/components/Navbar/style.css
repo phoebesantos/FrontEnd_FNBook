@@ -61,6 +61,27 @@
     color: white;
 }
 
+.links .nav-user {
+    color: #3B3B3B;
+    font-size: 12px;
+}
+
+.links .nav-logout {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid black;
+    color: #3B3B3B;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.links .nav-logout:hover {
+    background-color: black;
+    color: white;
+}
+
 
 
 
@@ -124,6 +145,10 @@
     }
 
     .links .btn-login {
+        margin-right: 0;
+    }
+
+    .links .nav-logout {
         margin-right: 0;
     }
 }

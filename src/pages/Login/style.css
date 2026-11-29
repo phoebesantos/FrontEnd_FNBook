@@ -126,6 +126,20 @@
     box-sizing: border-box;
 }
 
+.formulario .buttonLogin:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.formulario .auth-feedback {
+    margin: -10px 0 16px;
+    text-align: left;
+}
+
+.formulario .auth-feedback.error {
+    color: #b42318;
+}
+
 .main-container-content-link a {
     color: #000; 
     text-decoration: none; 
